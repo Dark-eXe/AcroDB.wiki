@@ -19,7 +19,6 @@ AcroDB
 │   │   ├── api
 │   │   │   └── routes.py
 │   │   ├── core
-│   │   │   ├── cache.py
 │   │   │   ├── config.py
 │   │   │   ├── rate_limit.py
 │   │   │   └── session.py
